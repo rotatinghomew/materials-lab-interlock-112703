@@ -1,0 +1,118 @@
+[
+  {
+    "at": 5,
+    "kind": "班次",
+    "ref": "S8",
+    "facts": {
+      "lead": "p13"
+    }
+  },
+  {
+    "at": 25,
+    "kind": "读取",
+    "ref": "D11",
+    "facts": {
+      "person": "p12",
+      "order": "W51",
+      "request": "R11"
+    }
+  },
+  {
+    "at": 27,
+    "kind": "进场观测",
+    "ref": "D11",
+    "facts": {
+      "receipt": "D11-17",
+      "request": "R11",
+      "observed": 26
+    }
+  },
+  {
+    "at": 30,
+    "kind": "读取",
+    "ref": "D11",
+    "facts": {
+      "person": "p11",
+      "order": "W51",
+      "request": "R12"
+    }
+  },
+  {
+    "at": 40,
+    "kind": "门端离线",
+    "ref": "D11",
+    "facts": {}
+  },
+  {
+    "at": 45,
+    "kind": "发起清场",
+    "ref": "S8",
+    "facts": {
+      "zone": "Z1"
+    }
+  },
+  {
+    "at": 55,
+    "kind": "核对提交",
+    "ref": "Z1",
+    "facts": {
+      "person": "p13",
+      "seen": []
+    }
+  },
+  {
+    "at": 80,
+    "kind": "培训到期",
+    "ref": "C21",
+    "facts": {}
+  },
+  {
+    "at": 88,
+    "kind": "维修门退场",
+    "ref": "D12",
+    "facts": {
+      "receipt": "D12-9",
+      "person": "p12",
+      "observed": 82
+    }
+  },
+  {
+    "at": 91,
+    "kind": "补送",
+    "ref": "D11",
+    "facts": {
+      "receipt": "D11-18",
+      "request": "R12",
+      "observed": 34
+    }
+  },
+  {
+    "at": 104,
+    "kind": "现场记录",
+    "ref": "Z1",
+    "facts": {
+      "person": "p14",
+      "seen": [
+        "p11"
+      ]
+    }
+  },
+  {
+    "at": 123,
+    "kind": "维修门退场",
+    "ref": "D12",
+    "facts": {
+      "receipt": "D12-10",
+      "person": "p11",
+      "observed": 120
+    }
+  },
+  {
+    "at": 180,
+    "kind": "班次",
+    "ref": "S9",
+    "facts": {
+      "lead": "p14"
+    }
+  }
+]

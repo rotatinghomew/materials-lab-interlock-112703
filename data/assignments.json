@@ -1,0 +1,33 @@
+[
+  {
+    "order": "W51",
+    "zone": "Z1",
+    "shift": "S8",
+    "host": "p12",
+    "guests": [
+      "p11"
+    ],
+    "starts": 0,
+    "ends": 180
+  },
+  {
+    "order": "W52",
+    "zone": "Z2",
+    "shift": "S8",
+    "host": "p14",
+    "guests": [
+      "p15"
+    ],
+    "starts": 0,
+    "ends": 180
+  },
+  {
+    "order": "W53",
+    "zone": "Z1",
+    "shift": "S9",
+    "host": "p14",
+    "guests": [],
+    "starts": 180,
+    "ends": 300
+  }
+]

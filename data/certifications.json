@@ -1,0 +1,32 @@
+[
+  {
+    "person": "p11",
+    "zone": "Z1",
+    "ticket": "C21",
+    "until": 80
+  },
+  {
+    "person": "p12",
+    "zone": "Z1",
+    "ticket": "C22",
+    "until": 280
+  },
+  {
+    "person": "p13",
+    "zone": "Z1",
+    "ticket": "C23",
+    "until": 280
+  },
+  {
+    "person": "p14",
+    "zone": "Z1",
+    "ticket": "C24",
+    "until": 280
+  },
+  {
+    "person": "p15",
+    "zone": "Z2",
+    "ticket": "C25",
+    "until": 280
+  }
+]

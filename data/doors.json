@@ -1,0 +1,17 @@
+[
+  {
+    "id": "D11",
+    "zone": "Z1",
+    "position": "装样门"
+  },
+  {
+    "id": "D12",
+    "zone": "Z1",
+    "position": "维修门"
+  },
+  {
+    "id": "D21",
+    "zone": "Z2",
+    "position": "装样门"
+  }
+]
